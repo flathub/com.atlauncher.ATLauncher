@@ -85,8 +85,8 @@ modules:
     sources:
       - type: file
         dest-filename: ATLauncher.jar
-        url: https://github.com/ATLauncher/ATLauncher/releases/download/v3.4.43.0/ATLauncher-3.4.43.0.jar
-        sha256: 19b9d8daa23675b2b058f777b8ee68a41478d279a7e2cbcc015880eca2949fe0
+        url: https://github.com/ATLauncher/ATLauncher/releases/download/v3.4.43.1/ATLauncher-3.4.43.1.jar
+        sha256: dd207cdc7186487b78519d499399a31143e51bf692d475f7593fa429cbb861e8
         x-checker-data:
           type: json
           url: https://api.github.com/repos/ATLauncher/ATLauncher/releases/latest
